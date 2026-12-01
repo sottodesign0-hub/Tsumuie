@@ -23,14 +23,15 @@ h1,h2,h3 { font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif J
 /* ---- HERO (写真レス・和紙に差す光) ---- */
 .hero { position:relative; height:72svh; min-height:430px; max-height:680px; width:100%; overflow:hidden;
   background:
-    radial-gradient(120% 90% at 78% 8%, rgba(224,170,110,.42) 0%, rgba(224,170,110,0) 46%),
-    radial-gradient(130% 120% at 18% 108%, rgba(39,70,90,.28) 0%, rgba(39,70,90,0) 52%),
-    linear-gradient(160deg, #f3ead9 0%, #efe4d1 40%, #e7dac4 100%); }
+    linear-gradient(180deg, rgba(246,239,228,.58) 0%, rgba(246,239,228,.12) 30%, rgba(246,239,228,0) 52%),
+    url('./hero.jpg') center 24% / cover no-repeat,
+    #e7dac4; }
+.hero-photo { display:none; }
 .hero::before { content:""; position:absolute; inset:0;
   background-image:linear-gradient(rgba(35,32,27,.05) 1px, transparent 1px);
-  background-size:100% 10px; opacity:.5; mix-blend-mode:multiply; }
+  background-size:100% 10px; opacity:.35; mix-blend-mode:multiply; }
 .hero::after { content:""; position:absolute; inset:0;
-  background:linear-gradient(180deg,rgba(255,250,240,.0) 40%,rgba(120,96,64,.14) 100%); }
+  background:linear-gradient(0deg, rgba(246,239,228,.82) 0%, rgba(246,239,228,0) 30%); }
 .hero-inner { position:absolute; inset:0; z-index:2; display:flex; justify-content:flex-end; align-items:flex-start;
   padding:clamp(24px,5vw,72px); }
 .hero-title { writing-mode:vertical-rl; text-orientation:upright;
@@ -153,9 +154,10 @@ footer a { color:#b6ac98; }
   .crumb { font-size:.8rem; }
 }
 
-/* ---- hero: horizontal, centered, photoless ---- */
-.hero{height:auto;min-height:clamp(300px,42svh,420px);max-height:none;display:flex;align-items:center;justify-content:center;background:#ffffff;}
+/* ---- hero: horizontal, centered, photo on top ---- */
+.hero{height:auto;min-height:0;max-height:none;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;background:#ffffff;}
 .hero::before,.hero::after{content:none;display:none;background:none;}
+.hero-photo{display:block;width:100%;height:auto;max-height:44svh;object-fit:cover;object-position:center 22%;}
 .hero-inner{position:relative;inset:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:clamp(14px,2.2vw,22px);padding:clamp(40px,7vw,78px) clamp(22px,5vw,56px);max-width:780px;margin:0 auto;}
 .hero .eyebrow{color:#9a6a35;}
 .hero-title{writing-mode:horizontal-tb;text-orientation:mixed;max-height:none;font-size:clamp(1.25rem,2.5vw,1.75rem);line-height:1.64;letter-spacing:.08em;color:#453626;}
@@ -198,6 +200,7 @@ footer a { color:#b6ac98; }
   </nav>
 
   <header class="hero">
+    <img class="hero-photo" src="./hero.jpg" alt="夕空を背に、人と愛犬が向き合うシルエット">
     <div class="hero-inner">
       <div class="eyebrow">大阪・交野市 ｜ 入居希望者 ｜ Tsumuie</div>
       <h1 class="hero-title">愛犬と、最後まで一緒にいられる家を。</h1>
