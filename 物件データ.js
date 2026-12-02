@@ -31,6 +31,24 @@ window.TSUMUIE_DATA = {
       tags: ["城下町", "歴史的町家", "リノベ向き"],
       image: "空き家紹介/tatsuno-web.jpg",
       desc: "歴史ある城下町の一角に佇む、味わい深い空き家。Tsumuieでの活用に向けて準備を進めています。公開前のご相談も承っています。"
+    },
+    {
+      id: "hagi-chinto",
+      status: "募集中",
+      featured: true,
+      title: "萩・椿東の家",
+      pref: "山口県",
+      city: "萩市",
+      station: "防長交通「団地入口」バス停 徒歩3分／JR東萩駅 約2.9km",
+      type: "一戸建て",
+      rent: null,
+      madori: "4DK",
+      menseki: "102.00㎡（約30坪）",
+      chiku: "1978年築",
+      tags: ["城下町", "ペット可", "室内リフォーム歴あり", "4DK"],
+      image: "空き家紹介/hagi-web.jpg",
+      desc: "世界遺産・萩城下町のはずれ、山を背に川の近く。焼杉の外壁に瓦屋根の木造二階建て。室内リフォーム済みで、屋内外ともにペットと暮らせる、住み継ぎを待つ4DKです。",
+      detailUrl: "https://sottodesign0-hub.github.io/Tsumuie/nyukyosha/hagi-chinto/"   // 詳細ページ（カードクリック／「詳しくみる」で遷移）
     }
 
     /* ↓↓ 2件目以降はこのテンプレをコピーして使ってください ↓↓

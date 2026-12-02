@@ -429,7 +429,7 @@
 
     /* ══ GATEWAY（入居者募集 / 空き家募集 への入口カード）══ */
     .gateway { padding: 80px 5%; background: linear-gradient(rgba(250,249,247,.88), rgba(250,249,247,.94)), url('image/haikei/4.jpg') center/cover fixed; }
-    .gw-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.8rem; max-width: 1020px; margin: 2.5rem auto 0; }
+    .gw-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.8rem; max-width: 1140px; margin: 2.5rem auto 0; }
     .gw-card { display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; text-decoration: none; color: inherit; box-shadow: 0 8px 24px rgba(28,26,23,.05); transition: transform .3s cubic-bezier(.2,.7,.2,1), box-shadow .3s; }
     .gw-card:hover { transform: translateY(-6px); box-shadow: 0 22px 44px rgba(28,26,23,.13); }
     .gw-card.gw-green { border-top: 3px solid var(--green); }
@@ -454,7 +454,8 @@
     .gw-desc { font-size: .87rem; color: var(--mid); line-height: 1.85; margin-bottom: 1.5rem; }
     .gw-foot { text-align: center; margin-top: 2.5rem; }
     .gw-more { display: inline-block; padding: .95rem 2.4rem; font-size: .92rem; }
-    @media (max-width: 720px) { .gw-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 980px) { .gw-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 680px) { .gw-grid { grid-template-columns: 1fr; } }
 
     /* ══ OWNER BENEFITS ══ */
     .benefits { background: linear-gradient(rgba(245,240,232,.88), rgba(245,240,232,.93)), url('image/haikei/3.jpg') center/cover fixed; padding: 80px 5%; }
@@ -708,6 +709,19 @@
         <h3 class="gw-title">入居者募集</h3>
         <span class="gw-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>兵庫県たつの市</span>
         <p class="gw-desc">賃貸で住みながら、将来は持ち家に。Tsumuieで暮らせる住まいをご紹介しています。</p>
+      </div>
+    </a>
+
+    <a class="gw-card gw-green" href="nyukyosha/hagi-chinto/">
+      <div class="gw-img">
+        <img src="空き家紹介/hagi-web.jpg" alt="入居者募集中の空き家（山口県萩市・椿東）">
+        <span class="gw-badge">新着・募集中</span>
+      </div>
+      <div class="gw-body">
+        <span class="gw-eyebrow">住まいを探している方へ</span>
+        <h3 class="gw-title">萩・椿東の家</h3>
+        <span class="gw-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>山口県萩市</span>
+        <p class="gw-desc">世界遺産・萩城下町のはずれ、山を背に川の近く。室内リフォーム済み・ペット可の4DK。住み継ぐ入居者を募集中です。</p>
       </div>
     </a>
 

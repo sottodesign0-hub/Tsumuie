@@ -123,6 +123,8 @@
   .card-wishes li::before{content:'';position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--orange);}
   .card-more{display:inline-flex;align-self:flex-start;margin-top:.3rem;font-size:.8rem;font-weight:700;color:var(--orange);border:1px solid var(--orange);border-radius:4px;padding:.5rem 1.1rem;letter-spacing:.02em;transition:background .25s,color .25s;}
   .card:hover .card-more{background:var(--orange);color:#fff;}
+  .card-more.cm-green{color:var(--green-d);border-color:var(--green-d);}
+  .card:hover .card-more.cm-green{background:var(--green-d);color:#fff;}
   .tags{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:auto;}
   .tag{font-size:.69rem;letter-spacing:.04em;padding:.26rem .7rem;border-radius:2px;background:rgba(43,191,173,.08);color:var(--green-d);}
   .t-akiya-accent .tag{background:rgba(245,131,26,.1);color:var(--orange);}
@@ -311,7 +313,8 @@
     if(p.chiku) meta.push(`<span class="dot">/</span><span>${esc(p.chiku)}</span>`);
     const tags = (p.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('');
     const area = [p.pref, p.city].filter(Boolean).join(' ');
-    return `<button class="card" data-id="${esc(p.id)}" data-tab="nyukyosha" style="animation-delay:${i*0.07}s">
+    const more = p.detailUrl ? `<span class="card-more cm-green">詳しくみる →</span>` : '';
+    return `<button class="card" data-id="${esc(p.id)}" data-tab="nyukyosha" data-detail="${esc(p.detailUrl||'')}" style="animation-delay:${i*0.07}s">
       <div class="card-img">${img}<span class="badge${badgeCls}">${esc(p.status)}</span><span class="card-no">${no2(i)}</span></div>
       <div class="card-body">
         <span class="card-area">${ICON_PIN}${esc(area)}</span>
@@ -321,6 +324,7 @@
         <div class="card-meta">${meta.join('')}</div>
         <p class="card-desc">${esc(p.desc)}</p>
         <div class="tags">${tags}</div>
+        ${more}
       </div></button>`;
   }
   function akiyaCard(p, i){
